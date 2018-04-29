@@ -1,0 +1,1 @@
+Our target audience is Disneyfans and everyone who want to know something about Disney movies. Most Disneyfans will be between the aged of 10 and 30, because people who are 30 now grew up with Disneymovies and up until today children still watch Disney mo.

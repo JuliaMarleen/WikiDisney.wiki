@@ -1,1 +1,0 @@
-Onze doelgroep zijn Disney fans en iedereen die wat over Disneyfilms willen weten. De meeste Disney fans zullen tussen de 10 en 30 jaar zijn, omdat de mensen die nu 30 zijn met Disneyfilms zijn opgegroeid en de kinderen van nu ook nog steeds Disneyfilms kijken. 
